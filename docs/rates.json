@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:56:16+08:00",
+  "generatedAt": "2026-12-19T14:42:42+08:00",
   "source": "中国人民银行 / 全国银行间同业拆借中心 / 各行官网 / 东方财富",
   "deposit": {
     "banks": [
@@ -62,7 +62,7 @@
       {
         "code": "psbc",
         "name": "中国邮政储蓄银行",
-        "updatedAt": "2026-12-18",
+        "updatedAt": "2026-12-19",
         "rates": {
           "term3m": 0.65,
           "term6m": 0.86,
@@ -175,29 +175,25 @@
   },
   "reference": {
     "deposit1y": 0.96,
-    "treasury10y": 1.49,
+    "treasury10y": 1.51,
     "insuranceCap": 2.0,
     "wealthManagement": 2.05,
     "csi300_10y_annualized": 3.83,
     "updatedDescription": "存款/国债/股票每日自动；寿险上限按监管季度机制联动；理财随官方半年报、年报更新",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   "metals": {
     "gold": {
       "name": "黄金9999（上海金交所）",
-      "price": 797.47,
+      "price": 792.82,
       "unit": "元/克",
-      "change": 1.59,
-      "changePct": 0.2,
-      "high": 797.5,
-      "low": 782.0,
-      "asOf": "2026-12-17",
+      "change": -4.65,
+      "changePct": -0.58,
+      "high": 802.0,
+      "low": 791.48,
+      "asOf": "2026-12-18",
       "source": "上海黄金交易所",
       "history": [
-        {
-          "date": "2026-06-10",
-          "close": 915.63
-        },
         {
           "date": "2026-06-11",
           "close": 896.01
@@ -713,24 +709,24 @@
         {
           "date": "2026-12-17",
           "close": 797.47
+        },
+        {
+          "date": "2026-12-18",
+          "close": 792.82
         }
       ]
     },
     "silver": {
       "name": "白银T+D（上海金交所）",
-      "price": 10360.0,
+      "price": 10225.0,
       "unit": "元/千克",
-      "change": 254.0,
-      "changePct": 2.51,
-      "high": 10370.0,
-      "low": 9870.0,
-      "asOf": "2026-12-17",
+      "change": -135.0,
+      "changePct": -1.3,
+      "high": 10500.0,
+      "low": 10173.0,
+      "asOf": "2026-12-18",
       "source": "上海黄金交易所",
       "history": [
-        {
-          "date": "2026-06-10",
-          "close": 15503.0
-        },
         {
           "date": "2026-06-11",
           "close": 15433.0
@@ -1246,6 +1242,10 @@
         {
           "date": "2026-12-17",
           "close": 10360.0
+        },
+        {
+          "date": "2026-12-18",
+          "close": 10225.0
         }
       ]
     },
