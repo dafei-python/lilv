@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:50:53+08:00",
+  "generatedAt": "2026-12-21T15:36:56+08:00",
   "source": "中国人民银行 / 全国银行间同业拆借中心 / 各行官网 / 东方财富",
   "deposit": {
     "banks": [
@@ -62,7 +62,7 @@
       {
         "code": "psbc",
         "name": "中国邮政储蓄银行",
-        "updatedAt": "2026-12-20",
+        "updatedAt": "2026-12-21",
         "rates": {
           "term3m": 0.65,
           "term6m": 0.86,
@@ -77,13 +77,13 @@
   },
   "lpr": {
     "current": {
-      "date": "2026-11-20",
+      "date": "2026-12-21",
       "lpr1y": 3.0,
       "lpr5y": 3.5
     },
     "history": [
       {
-        "date": "2026-11-20",
+        "date": "2026-12-21",
         "lpr1y": 3.0,
         "lpr5y": 3.5
       },
@@ -178,9 +178,9 @@
     "treasury10y": 1.51,
     "insuranceCap": 2.0,
     "wealthManagement": 2.05,
-    "csi300_10y_annualized": 3.83,
+    "csi300_10y_annualized": 3.79,
     "updatedDescription": "存款/国债/股票每日自动；寿险上限按监管季度机制联动；理财随官方半年报、年报更新",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-21"
   },
   "metals": {
     "gold": {
@@ -1251,19 +1251,15 @@
     },
     "fx": {
       "name": "美元兑人民币中间价",
-      "price": 6.706,
+      "price": 6.7083,
       "unit": "",
-      "change": -0.0027,
-      "changePct": -0.04,
-      "high": 6.706,
-      "low": 6.706,
-      "asOf": "2026-12-18",
+      "change": 0.0023,
+      "changePct": 0.03,
+      "high": 6.7083,
+      "low": 6.7083,
+      "asOf": "2026-12-21",
       "source": "中国外汇交易中心",
       "history": [
-        {
-          "date": "2026-06-11",
-          "close": 6.815
-        },
         {
           "date": "2026-06-12",
           "close": 6.8109
@@ -1779,9 +1775,13 @@
         {
           "date": "2026-12-18",
           "close": 6.706
+        },
+        {
+          "date": "2026-12-21",
+          "close": 6.7083
         }
       ]
     },
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-21"
   }
 }
