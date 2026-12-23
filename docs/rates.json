@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:45:26+08:00",
+  "generatedAt": "2026-12-23T15:36:24+08:00",
   "source": "中国人民银行 / 全国银行间同业拆借中心 / 各行官网 / 东方财富",
   "deposit": {
     "banks": [
@@ -62,7 +62,7 @@
       {
         "code": "psbc",
         "name": "中国邮政储蓄银行",
-        "updatedAt": "2026-12-22",
+        "updatedAt": "2026-12-23",
         "rates": {
           "term3m": 0.65,
           "term6m": 0.86,
@@ -175,29 +175,25 @@
   },
   "reference": {
     "deposit1y": 0.96,
-    "treasury10y": 1.51,
+    "treasury10y": 1.52,
     "insuranceCap": 2.0,
     "wealthManagement": 2.05,
-    "csi300_10y_annualized": 3.72,
+    "csi300_10y_annualized": 3.74,
     "updatedDescription": "存款/国债/股票每日自动；寿险上限按监管季度机制联动；理财随官方半年报、年报更新",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   "metals": {
     "gold": {
       "name": "黄金9999（上海金交所）",
-      "price": 789.58,
+      "price": 778.27,
       "unit": "元/克",
-      "change": -3.24,
-      "changePct": -0.41,
-      "high": 799.0,
-      "low": 783.0,
-      "asOf": "2026-12-21",
+      "change": -11.31,
+      "changePct": -1.43,
+      "high": 793.0,
+      "low": 776.56,
+      "asOf": "2026-12-22",
       "source": "上海黄金交易所",
       "history": [
-        {
-          "date": "2026-06-12",
-          "close": 907.47
-        },
         {
           "date": "2026-06-15",
           "close": 937.51
@@ -713,24 +709,24 @@
         {
           "date": "2026-12-21",
           "close": 789.58
+        },
+        {
+          "date": "2026-12-22",
+          "close": 778.27
         }
       ]
     },
     "silver": {
       "name": "白银T+D（上海金交所）",
-      "price": 10248.0,
+      "price": 9878.0,
       "unit": "元/千克",
-      "change": 23.0,
-      "changePct": 0.22,
-      "high": 10446.0,
-      "low": 10075.0,
-      "asOf": "2026-12-21",
+      "change": -370.0,
+      "changePct": -3.61,
+      "high": 10244.0,
+      "low": 9854.0,
+      "asOf": "2026-12-22",
       "source": "上海黄金交易所",
       "history": [
-        {
-          "date": "2026-06-12",
-          "close": 15800.0
-        },
         {
           "date": "2026-06-15",
           "close": 16869.0
@@ -1246,24 +1242,24 @@
         {
           "date": "2026-12-21",
           "close": 10248.0
+        },
+        {
+          "date": "2026-12-22",
+          "close": 9878.0
         }
       ]
     },
     "fx": {
       "name": "美元兑人民币中间价",
-      "price": 6.706,
+      "price": 6.7081,
       "unit": "",
-      "change": -0.0023,
-      "changePct": -0.03,
-      "high": 6.706,
-      "low": 6.706,
-      "asOf": "2026-12-22",
+      "change": 0.0021,
+      "changePct": 0.03,
+      "high": 6.7081,
+      "low": 6.7081,
+      "asOf": "2026-12-23",
       "source": "中国外汇交易中心",
       "history": [
-        {
-          "date": "2026-06-15",
-          "close": 6.8088
-        },
         {
           "date": "2026-06-16",
           "close": 6.8108
@@ -1779,9 +1775,13 @@
         {
           "date": "2026-12-22",
           "close": 6.706
+        },
+        {
+          "date": "2026-12-23",
+          "close": 6.7081
         }
       ]
     },
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   }
 }
